@@ -1,0 +1,117 @@
+{
+  "id_name": "skrei_with_soy_butter",
+  "id": 59,
+  "title": "Skrei med sojasmör",
+  "serves": 4,
+  "ingredients": [
+    {
+      "groupId": 1,
+      "amount": 800,
+      "unit": "g",
+      "unitSymbol": "g",
+      "ingredientName": "skrei med skinn"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "salt"
+    },
+    {
+      "groupId": 1,
+      "amount": 50,
+      "unit": "g",
+      "unitSymbol": "g",
+      "ingredientName": "smör"
+    },
+    {
+      "groupId": 1,
+      "amount": 2,
+      "unit": "tablespoon",
+      "unitSymbol": "msk",
+      "ingredientName": "riven färsk ingefära"
+    },
+    {
+      "groupId": 1,
+      "amount": 2,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "schalottenlökar, finhackade"
+    },
+    {
+      "groupId": 1,
+      "amount": 3,
+      "unit": "clove",
+      "unitSymbol": "st",
+      "ingredientName": "vitlöksklyftor, finhackade"
+    },
+    {
+      "groupId": 1,
+      "amount": 1.5,
+      "unit": "tablespoon",
+      "unitSymbol": "msk",
+      "ingredientName": "japansk soja"
+    },
+    {
+      "groupId": 1,
+      "amount": 1,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "lime"
+    },
+    {
+      "groupId": 1,
+      "amount": 1,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "salladslök, finskuren"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "jasminris"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "wokade grönsaker"
+    }
+  ],
+  "instructions": [
+    {
+      "groupId": 1,
+      "stepNumber": 1,
+      "instruction": "Skrapa skinnet på fisken med en vass kniv och torka av."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 2,
+      "instruction": "Hetta upp en teflonpanna och lägg i fisken med skinnsidan nedåt. Stek tills skinnet får fin färg, cirka 2 minuter."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 3,
+      "instruction": "Sänk värmen och låt fisken bli klar, 5–10 minuter beroende på hur tjocka bitarna är, eller tills köttet har vitnat. Salta. Fisken behöver inte vändas."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 4,
+      "instruction": "Bryn under tiden smöret i en liten kastrull tills det doftar nötigt. Tillsätt ingefära, schalottenlök och vitlök. Låt löken mjukna lite innan du häller i soja och limesaft."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 5,
+      "instruction": "Lägg upp fisken på tallrikar och slå över sojasmöret. Garnera med salladslök."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 6,
+      "instruction": "Servera med jasminris och wokade grönsaker."
+    }
+  ]
+}

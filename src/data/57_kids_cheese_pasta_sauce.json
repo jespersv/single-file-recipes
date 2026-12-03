@@ -1,0 +1,105 @@
+{
+  "id_name": "kids_cheese_pasta_sauce",
+  "id": 57,
+  "title": "Barn ost pasta sås",
+  "serves": null,
+  "ingredients": [
+    {
+      "groupId": 1,
+      "amount": 50,
+      "unit": "gram",
+      "unitSymbol": "g",
+      "ingredientName": "smör"
+    },
+    {
+      "groupId": 1,
+      "amount": 1,
+      "unit": "tablespoon",
+      "unitSymbol": "msk",
+      "ingredientName": "mjöl"
+    },
+    {
+      "groupId": 1,
+      "amount": 3,
+      "unit": "dl",
+      "unitSymbol": "dl",
+      "ingredientName": "mjölk"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "vitpeppar"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "kycklingfond"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "salt"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "grädde, 1–2 dl"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "ljus soja"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "majsmjöl"
+    },
+    {
+      "groupId": 1,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "vatten"
+    }
+  ],
+  "instructions": [
+    {
+      "groupId": 1,
+      "stepNumber": 1,
+      "instruction": "Smält smöret i en kastrull och rör ner mjölet."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 2,
+      "instruction": "Häll i mjölken och koka upp."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 3,
+      "instruction": "Krydda med vitpeppar, kycklingfond och salt."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 4,
+      "instruction": "Tillsätt grädden (1–2 dl) och ljus soja."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 5,
+      "instruction": "Red av såsen med majsmjöl utrört i vatten."
+    }
+  ]
+}

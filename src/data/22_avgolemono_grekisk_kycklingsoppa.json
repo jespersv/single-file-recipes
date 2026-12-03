@@ -1,0 +1,171 @@
+{
+  "id_name": "avgolemono_greek_chicken_soup",
+  "id": 56,
+  "title": "Avgolemono - grekisk kycklingsoppa",
+  "serves": 4,
+  "ingredients": [
+    {
+      "groupId": 1,
+      "amount": 2,
+      "unit": "stalk",
+      "unitSymbol": "st",
+      "ingredientName": "selleri"
+    },
+    {
+      "groupId": 1,
+      "amount": 1,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "gul lök"
+    },
+    {
+      "groupId": 1,
+      "amount": 2,
+      "unit": "clove",
+      "unitSymbol": "st",
+      "ingredientName": "vitlök"
+    },
+    {
+      "groupId": 1,
+      "amount": 2,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "kycklingskrov"
+    },
+    {
+      "groupId": 1,
+      "amount": 2,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "lagerblad"
+    },
+    {
+      "groupId": 1,
+      "amount": 3,
+      "unit": "sprig",
+      "unitSymbol": "st",
+      "ingredientName": "färsk timjan"
+    },
+    {
+      "groupId": 1,
+      "amount": 3,
+      "unit": "l",
+      "unitSymbol": "l",
+      "ingredientName": "vatten"
+    },
+    {
+      "groupId": 1,
+      "amount": 10,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "svartpepparkorn"
+    },
+    {
+      "groupId": 2,
+      "amount": 1,
+      "unit": "stalk",
+      "unitSymbol": "st",
+      "ingredientName": "selleri"
+    },
+    {
+      "groupId": 2,
+      "amount": 1,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "schalottenlök"
+    },
+    {
+      "groupId": 2,
+      "amount": 1,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "liten morot"
+    },
+    {
+      "groupId": 2,
+      "amount": 1,
+      "unit": "clove",
+      "unitSymbol": "st",
+      "ingredientName": "vitlök"
+    },
+    {
+      "groupId": 2,
+      "amount": 1,
+      "unit": "tablespoon",
+      "unitSymbol": "msk",
+      "ingredientName": "olivolja"
+    },
+    {
+      "groupId": 2,
+      "amount": 100,
+      "unit": "g",
+      "unitSymbol": "g",
+      "ingredientName": "kokt eller stekt kyckling"
+    },
+    {
+      "groupId": 2,
+      "amount": 1.5,
+      "unit": "dl",
+      "unitSymbol": "dl",
+      "ingredientName": "risoni"
+    },
+    {
+      "groupId": 2,
+      "amount": 1,
+      "unit": "piece",
+      "unitSymbol": "st",
+      "ingredientName": "ägg"
+    },
+    {
+      "groupId": 2,
+      "amount": 0.5,
+      "unit": "dl",
+      "unitSymbol": "dl",
+      "ingredientName": "färskpressad citronsaft"
+    },
+    {
+      "groupId": 2,
+      "amount": null,
+      "unit": null,
+      "unitSymbol": null,
+      "ingredientName": "salt"
+    }
+  ],
+  "instructions": [
+    {
+      "groupId": 1,
+      "stepNumber": 1,
+      "instruction": "Grovhacka selleri, lök och vitlök. Lägg i en stor kastrull med kycklingskrov, lagerblad, timjan, vatten och svartpepparkorn. Koka i 45 minuter."
+    },
+    {
+      "groupId": 1,
+      "stepNumber": 2,
+      "instruction": "Sila buljongen och låt den svalna. När den är kall är det lätt att ta bort fettet från ytan."
+    },
+    {
+      "groupId": 2,
+      "stepNumber": 1,
+      "instruction": "Finhacka selleri, schalottenlök, morot och vitlök. Fräs i olivolja i en kastrull tills grönsakerna blir glansiga, utan att de får färg."
+    },
+    {
+      "groupId": 2,
+      "stepNumber": 2,
+      "instruction": "Häll i 1 liter av buljongen och låt koka upp. Smaka av med salt och lägg i kycklingen."
+    },
+    {
+      "groupId": 2,
+      "stepNumber": 3,
+      "instruction": "Tillsätt risoni och koka mjuk, ca 10 minuter."
+    },
+    {
+      "groupId": 2,
+      "stepNumber": 4,
+      "instruction": "Vispa ihop ägg och citronsaft i en liten skål. Ta kastrullen från värmen och vispa ner 1 dl av den varma soppan i äggblandningen."
+    },
+    {
+      "groupId": 2,
+      "stepNumber": 5,
+      "instruction": "Häll tillbaka äggblandningen i kastrullen under omrörning. Soppan blir tjock och krämig. Låt den inte koka igen, då skär den sig. Servera direkt."
+    }
+  ]
+}
